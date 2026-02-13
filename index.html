@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Side Hustle</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background-image: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)), 
+    url("https://i.ibb.co/mFPxLrSK/images.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Glass Card */
+.card{
+    width:1000px;
+    max-width:95%;
+    display:flex;
+    border-radius:20px;
+    backdrop-filter: blur(15px);
+    background:rgba(255,255,255,0.08);
+    box-shadow:0 25px 60px rgba(0,0,0,0.5);
+    overflow:hidden;
+    transition:0.4s ease;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* Content */
+.content{
+    flex:1;
+    padding:50px;
+    color:#fff;
+}
+
+.badge{
+    display:inline-block;
+    background:linear-gradient(45deg,#ff7b00,#ffb347);
+    padding:8px 20px;
+    border-radius:50px;
+    font-size:14px;
+    margin-bottom:20px;
+    font-weight:500;
+}
+
+.content h1{
+    font-size:42px;
+    line-height:1.2;
+    margin-bottom:15px;
+}
+
+.highlight{
+    color:#ffb347;
+}
+
+.subtext{
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:25px;
+}
+
+.features{
+    list-style:none;
+    margin-bottom:35px;
+}
+
+.features li{
+    margin-bottom:12px;
+    font-size:16px;
+    display:flex;
+    align-items:center;
+}
+
+.features li::before{
+    content:"✔";
+    color:#00ffae;
+    margin-right:10px;
+    font-weight:bold;
+}
+
+/* Animated Button */
+.cta{
+    position:relative;
+    display:inline-block;
+    padding:16px 40px;
+    background:linear-gradient(45deg,#ff6a00,#ffb347);
+    color:#fff;
+    font-size:18px;
+    font-weight:600;
+    text-decoration:none;
+    border-radius:50px;
+    overflow:hidden;
+    transition:0.3s ease;
+    box-shadow:0 10px 25px rgba(255,106,0,0.5);
+}
+
+.cta::before{
+    content:'';
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:100%;
+    height:100%;
+    background:linear-gradient(120deg,transparent,rgba(255,255,255,0.6),transparent);
+    transition:0.6s;
+}
+
+.cta:hover::before{
+    left:100%;
+}
+
+.cta:hover{
+    transform:scale(1.08);
+    box-shadow:0 15px 35px rgba(255,106,0,0.8);
+}
+
+/* Side Image */
+.image-section{
+    flex:1;
+    min-height:500px;
+    position:relative;
+    overflow:hidden;
+}
+
+.image-inner{
+    position:absolute;
+    inset:0;
+    background-image: url("https://i.ibb.co/twvkssnm/woman-shopping-online-at-home.webp");
+    background-size: cover;
+    background-position: center;
+    animation: cinematicZoom 12s ease-in-out infinite alternate;
+}
+
+/* Dark gradient overlay */
+.image-section::after{
+    content:'';
+    position:absolute;
+    inset:0;
+    background:linear-gradient(to right,rgba(0,0,0,0.4),transparent);
+}
+
+/* Smooth zoom without distortion */
+@keyframes cinematicZoom{
+    from{
+        transform: scale(1);
+    }
+    to{
+        transform: scale(1.1);
+    }
+}
+
+
+
+
+
+
+.image-section::after{
+    content:'';
+    position:absolute;
+    inset:0;
+    background:linear-gradient(to right,rgba(0,0,0,0.4),transparent);
+}
+
+/* Responsive */
+@media(max-width:900px){
+    .card{
+        flex-direction:column;
+    }
+    .image-section{
+        height:350px;
+    }
+    .content{
+        padding:30px;
+    }
+    .content h1{
+        font-size:30px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="content">
+        <span class="badge">U.S. Residents Only</span>
+
+        <h1>
+            <span class="highlight">Side Hustle</span><br>
+            At Home!
+        </h1>
+
+        <div class="subtext">
+            Earn $500 – $5,000 / mo.
+        </div>
+
+        <ul class="features">
+            <li>Make Money Online</li>
+            <li>No Experience Needed</li>
+            <li>Flexible Schedule</li>
+        </ul>
+
+        <a href="#" class="cta">Get Access Now</a>
+    </div>
+
+    <div class="image-section">
+    <div class="image-inner"></div>
+</div>
+
+
+</div>
+
+</body>
+</html>
